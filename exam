@@ -1,0 +1,3 @@
+#!/bin/sh
+# The exam tool. ./exam with no arguments lists the commands.
+exec python3 "$(dirname "$0")/exam.d/exam.py" "$@"

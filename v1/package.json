@@ -1,0 +1,15 @@
+{
+  "name": "tickets",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A box office that sells tickets to one concert",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "pg": "8.13.1"
+  }
+}
